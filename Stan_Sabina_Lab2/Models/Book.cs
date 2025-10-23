@@ -20,4 +20,6 @@ public class Book
     
     public int? PublisherID { get; set; }
     public Publisher? Publisher { get; set; } 
+    
+    public ICollection<BookCategory>? BookCategories { get; set; }
 }
