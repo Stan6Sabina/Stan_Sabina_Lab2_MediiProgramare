@@ -20,7 +20,7 @@ namespace Stan_Sabina_Lab2.Pages.Categories
         }
 
         public Category Category { get; set; } = default!;
-
+        public List<Book> Books { get; set; }
         public async Task<IActionResult> OnGetAsync(int? id)
         {
             if (id == null)
@@ -28,7 +28,11 @@ namespace Stan_Sabina_Lab2.Pages.Categories
                 return NotFound();
             }
 
-            var category = await _context.Category.FirstOrDefaultAsync(m => m.ID == id);
+            var category = await _context.Category
+                .Include(c => c.BookCategories)
+                .ThenInclude(bc => bc.Book)
+                .ThenInclude(b => b.Author)
+                .FirstOrDefaultAsync(m => m.ID == id);
             if (category == null)
             {
                 return NotFound();
@@ -37,6 +41,10 @@ namespace Stan_Sabina_Lab2.Pages.Categories
             {
                 Category = category;
             }
+
+            Books = Category.BookCategories?
+                .Select(bc => bc.Book)
+                .ToList() ?? new List<Book>();
             return Page();
         }
     }

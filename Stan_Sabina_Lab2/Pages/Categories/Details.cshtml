@@ -21,6 +21,33 @@
     </dl>
 </div>
 <div>
+    <h4>Books in this Category</h4>
+    @if (Model.Books != null && Model.Books.Any())
+    {
+        <table class="table">
+            <thead>
+            <tr>
+                <th>Title</th>
+                <th>Author</th>
+            </tr>
+            </thead>
+            <tbody>
+            @foreach (var book in Model.Books)
+            {
+                <tr>
+                    <td>@book.Title</td>
+                    <td>@book.Author?.FullName</td>
+                </tr>
+            }
+            </tbody>
+        </table>
+    }
+    else
+    {
+        <p>No books found in this category.</p>
+    }
+</div>
+<div>
     <a asp-page="./Edit" asp-route-id="@Model.Category.ID">Edit</a> |
     <a asp-page="./Index">Back to List</a>
 </div>

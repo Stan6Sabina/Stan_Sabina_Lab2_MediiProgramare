@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "dVJ9HZvhwWQ=",
+  "dgSpecHash": "6AxkvlLumV8=",
   "success": true,
-  "projectFilePath": "/Users/sabinastan/Desktop/lab2/Stan_Sabina_Lab2/Stan_Sabina_Lab2/Stan_Sabina_Lab2.csproj",
+  "projectFilePath": "/Users/sabinastan/Documents/Work/Facultate/Medii/Stan_Sabina_Lab2/Stan_Sabina_Lab2.csproj",
   "expectedPackageFiles": [
     "/Users/sabinastan/.nuget/packages/azure.core/1.38.0/azure.core.1.38.0.nupkg.sha512",
     "/Users/sabinastan/.nuget/packages/azure.identity/1.11.4/azure.identity.1.11.4.nupkg.sha512",

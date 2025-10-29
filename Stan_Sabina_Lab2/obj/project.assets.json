@@ -7916,11 +7916,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/sabinastan/Desktop/lab2/Stan_Sabina_Lab2/Stan_Sabina_Lab2/Stan_Sabina_Lab2.csproj",
+      "projectUniqueName": "/Users/sabinastan/Documents/Work/Facultate/Medii/Stan_Sabina_Lab2/Stan_Sabina_Lab2.csproj",
       "projectName": "Stan_Sabina_Lab2",
-      "projectPath": "/Users/sabinastan/Desktop/lab2/Stan_Sabina_Lab2/Stan_Sabina_Lab2/Stan_Sabina_Lab2.csproj",
+      "projectPath": "/Users/sabinastan/Documents/Work/Facultate/Medii/Stan_Sabina_Lab2/Stan_Sabina_Lab2.csproj",
       "packagesPath": "/Users/sabinastan/.nuget/packages/",
-      "outputPath": "/Users/sabinastan/Desktop/lab2/Stan_Sabina_Lab2/Stan_Sabina_Lab2/obj/",
+      "outputPath": "/Users/sabinastan/Documents/Work/Facultate/Medii/Stan_Sabina_Lab2/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/sabinastan/.nuget/NuGet/NuGet.Config"
