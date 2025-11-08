@@ -852,3 +852,11 @@
 /Users/sabinastan/Documents/Work/Facultate/Medii/Stan_Sabina_Lab2/obj/Debug/net8.0/Stan_Sabina_Lab2.pdb
 /Users/sabinastan/Documents/Work/Facultate/Medii/Stan_Sabina_Lab2/obj/Debug/net8.0/Stan_Sabina_Lab2.genruntimeconfig.cache
 /Users/sabinastan/Documents/Work/Facultate/Medii/Stan_Sabina_Lab2/obj/Debug/net8.0/ref/Stan_Sabina_Lab2.dll
+/Users/sabinastan/Documents/Work/Facultate/Medii/Stan_Sabina_Lab2/bin/Debug/net8.0/Microsoft.AspNetCore.Cryptography.Internal.dll
+/Users/sabinastan/Documents/Work/Facultate/Medii/Stan_Sabina_Lab2/bin/Debug/net8.0/Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+/Users/sabinastan/Documents/Work/Facultate/Medii/Stan_Sabina_Lab2/bin/Debug/net8.0/Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+/Users/sabinastan/Documents/Work/Facultate/Medii/Stan_Sabina_Lab2/bin/Debug/net8.0/Microsoft.AspNetCore.Identity.UI.dll
+/Users/sabinastan/Documents/Work/Facultate/Medii/Stan_Sabina_Lab2/bin/Debug/net8.0/Microsoft.Extensions.FileProviders.Embedded.dll
+/Users/sabinastan/Documents/Work/Facultate/Medii/Stan_Sabina_Lab2/bin/Debug/net8.0/Microsoft.Extensions.Identity.Core.dll
+/Users/sabinastan/Documents/Work/Facultate/Medii/Stan_Sabina_Lab2/bin/Debug/net8.0/Microsoft.Extensions.Identity.Stores.dll
+/Users/sabinastan/Documents/Work/Facultate/Medii/Stan_Sabina_Lab2/obj/Debug/net8.0/Stan_Sabina_Lab2.MvcApplicationPartsAssemblyInfo.cs
