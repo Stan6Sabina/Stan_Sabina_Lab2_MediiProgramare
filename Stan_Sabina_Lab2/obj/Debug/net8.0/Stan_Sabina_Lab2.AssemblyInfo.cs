@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Stan_Sabina_Lab2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eed470e6988def276ee82fe3d91a94d0bad07468")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b0ebb99c73dbfea0578f8fc1d3124a5fcc8a31e1")]
 [assembly: System.Reflection.AssemblyProductAttribute("Stan_Sabina_Lab2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Stan_Sabina_Lab2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

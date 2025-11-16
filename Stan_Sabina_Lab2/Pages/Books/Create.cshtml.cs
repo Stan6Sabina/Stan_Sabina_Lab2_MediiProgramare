@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.Mvc.Rendering;
@@ -10,6 +11,7 @@ using Stan_Sabina_Lab2.Models;
 
 namespace Stan_Sabina_Lab2.Pages.Books
 {
+    [Authorize(Roles = "Admin")]
     public class CreateModel : BookCategoriesPageModel
     {
         private readonly Stan_Sabina_Lab2.Data.Stan_Sabina_Lab2Context _context;
@@ -52,6 +54,15 @@ namespace Stan_Sabina_Lab2.Pages.Books
                 }
             }
             Book.BookCategories = newBook.BookCategories;
+
+            if (!ModelState.IsValid)
+            {
+                ViewData["PublisherID"] = new SelectList(_context.Set<Publisher>(), "ID", "PublisherName");
+                ViewData["AuthorID"] = new SelectList(_context.Set<Author>(), "ID", "AuthorName");
+                PopulateAssignedCategoryData(_context, Book);
+                return Page();
+            }
+
             _context.Book.Add(Book);
             await _context.SaveChangesAsync();
             return RedirectToPage("./Index");
